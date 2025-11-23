@@ -1,4 +1,5 @@
-4tp Jakub Borkowski
+# Autor
+## 4tp Jakub Borkowski
 
 E-mail: jakub.borkowski@zsegw.pl
 
