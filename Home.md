@@ -1,12 +1,9 @@
 # Spis Treści
 
 ## Narzędzia offline do tworzenia dokumentacji:
+1. [Javadoc](url)
+2. [PyDoc]
+3. [Sphinx]
+4. [phpDocumentator]
 
-
-    1. JavaDoc dla języka Java tworzy witrynę dokumentacji
-
-    2. PyDoc dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej
-
-    3. Sphinx dla języka Python tworzy witrynę dokumentacji
-
-    4. phpDocumentator dla języka PHP tworzy witrynę dokumentacji
+## [Autor](url)
