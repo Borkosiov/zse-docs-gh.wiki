@@ -7,4 +7,4 @@
 
 * School: ZSE, room 201, 2-floor
 
-* Link RtD: 
+* Link RtD: https://zse-4tp-jakbor-rtd.readthedocs.io/en/latest/
